@@ -6,15 +6,9 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Sprint 3 | Dark Tech Devlog</title>
+  <title>Sprint 3 | Persoonlijkheid & AI-ontwikkeling</title>
   <link rel="stylesheet" href="style.css">
-  <style>
-    .article-page .page-heading { padding-top: 65px; padding-bottom: 40px; }
-    .article-page .summary-box > .section-number { display: block; }
-    .article-page .article-content pre { max-width: 100%; overflow-x: auto; }
-  </style>
 </head>
-
 <body>
 
 <header class="site-header">
@@ -22,7 +16,6 @@
     <a href="index.html" class="logo">
       <span class="logo-icon">&lt;/&gt;</span> DEVLOG.
     </a>
-
     <div class="nav-links">
       <a href="index.html">Home</a>
       <a href="sprint1.html">Sprint 1</a>
@@ -34,53 +27,27 @@
 
 <main class="container article-page">
 
-  <section class="page-heading">
+  <div class="page-heading">
     <span class="sprint-tag">SPRINT 03</span>
-    <h1>Van AI-speelgoed naar een vertrouwenspersoon</h1>
+    <h1>Persoonlijkheid &amp; AI-ontwikkeling</h1>
     <p class="page-subtitle">
-      De ontwikkeling van Teddy's persoonlijkheid, technische
-      iteraties, emotionele afhankelijkheid, surveillance
-      en gebruikerstesten.
+      Het verder ontwikkelen van Teddy's persoonlijkheid, de LLM en de automatische diary-demo.
     </p>
-  </section>
+  </div>
 
   <div class="summary-box">
-    <span class="section-number">SAMENVATTING</span>
-
+    <span class="eyebrow">SAMENVATTING</span>
     <p>
-      Tijdens deze sprint heb ik mij voornamelijk beziggehouden
-      met het verder ontwikkelen van de LLM van onze teddybeer.
-      Waar mijn focus in Sprint 2 vooral lag op het werkend krijgen
-      van de AI, wilde ik deze sprint meer aandacht besteden aan
-      het gedrag en de persoonlijkheid van Teddy.
-    </p>
-
-    <p>
-      Ik heb verschillende persoonlijkheidsstages ontwikkeld,
-      gewerkt aan een automatische diary-demo en meerdere
-      technische testen en gebruikerstesten uitgevoerd.
-      Hierbij heb ik onderzocht hoe ethische onderwerpen zoals
-      paternalisme, emotionele afhankelijkheid, personalisatie
-      en surveillance zichtbaar gemaakt kunnen worden in ons
-      prototype.
-    </p>
-
-    <p>
-      Tijdens de ontwikkeling liep ik tegen verschillende
-      problemen aan. Door mijn prompts te analyseren, code
-      aan te passen en opnieuw te testen, heb ik geprobeerd
-      deze problemen gericht op te lossen. In deze devlog
-      beschrijf ik niet alleen het eindresultaat, maar ook
-      mijn denkproces en de keuzes die ik als developer
-      heb gemaakt.
+      Tijdens deze sprint heb ik vier persoonlijkheidsstages ontwikkeld, gewerkt aan de automatische diary-demo en technische testen en gebruikerstesten uitgevoerd. Op basis van de resultaten heb ik de LLM meerdere keren aangepast. Hierbij heb ik onderzocht hoe personalisatie, paternalisme, emotionele afhankelijkheid en surveillance zichtbaar kunnen worden in ons prototype.
     </p>
   </div>
 
   <div class="article-layout">
 
     <aside class="sidebar">
-      <span class="sidebar-title">INHOUD</span>
+      <p class="sidebar-title">INHOUD</p>
 
+      <a href="#rol">Mijn rol</a>
       <a href="#doel">Mijn doel</a>
       <a href="#diary">Diary-demo</a>
       <a href="#ethics">Ethische ontwerpkeuzes</a>
@@ -99,9 +66,23 @@
 
       <!-- DOEL VAN DE SPRINT -->
 
+      <section id="rol">
+        <span class="section-number">01 / MIJN BIJDRAGE</span>
+        <h2>Mijn rol binnen het project</h2>
+        <p>
+          Tijdens deze sprint was ik vooral verantwoordelijk voor het verder ontwikkelen van de LLM en de persoonlijkheid van Teddy. In Sprint 2 had ik gewerkt aan de basis van de LLM. Deze sprint heb ik die uitgebreid met vier persoonlijkheidsstages, een interactieteller en dynamische instructies voor de system prompt. Ik heb mijn wijzigingen gecombineerd met de bestaande leeftijdsaanpassing en spraakpipeline van mijn teamgenoot.
+        </p>
+        <p>
+          Daarnaast heb ik gewerkt aan een automatische diary-demo op basis van het fictieve verhaal van Emma. Deze demo is nog niet af. Ik heb verschillende versies van de prompts getest, problemen in de antwoorden onderzocht en de instructies aangepast. Ook heb ik gebruikerstesten uitgevoerd en de feedback via Teams gedeeld zodat deze meegenomen kan worden in het adviesrapport.
+        </p>
+        <p>
+          Mijn bijdrage bestond dus niet alleen uit het schrijven van code, maar ook uit het onderzoeken van het gedrag van de LLM en het vertalen van onze ethische ontwerpvragen naar een werkend prototype. De volgende secties laten zien welke keuzes ik heb gemaakt, wat niet werkte en hoe ik dit heb geprobeerd te verbeteren.
+        </p>
+      </section>
+
       <section id="doel">
 
-        <span class="section-number">01 / DOEL</span>
+        <span class="section-number">02 / DOEL</span>
         <h2>Doel van de sprint</h2>
 
         <p>
@@ -161,7 +142,7 @@
 
       <section id="diary">
 
-        <span class="section-number">02 / DIARY-DEMO</span>
+        <span class="section-number">03 / DIARY-DEMO</span>
         <h2>Automatische diary-demo</h2>
 
         <h3>Aanleiding</h3>
@@ -301,7 +282,7 @@ the current spoken line.</code></pre>
 
       <section id="ethics">
 
-        <span class="section-number">03 / ONTWERPKEUZES</span>
+        <span class="section-number">04 / ONTWERPKEUZES</span>
         <h2>Van ethische vraagstukken naar ontwerpkeuzes</h2>
 
         <p>
@@ -502,7 +483,7 @@ the current spoken line.</code></pre>
 
       <section id="stages">
 
-        <span class="section-number">04 / PERSOONLIJKHEID</span>
+        <span class="section-number">05 / PERSOONLIJKHEID</span>
         <h2>De vier persoonlijkheidsstages</h2>
 
         <p>
@@ -628,7 +609,7 @@ the current spoken line.</code></pre>
 
       <section id="implementation">
 
-        <span class="section-number">05 / ONTWIKKELING</span>
+        <span class="section-number">06 / ONTWIKKELING</span>
         <h2>Technische implementatie</h2>
 
         <p>
@@ -930,7 +911,7 @@ Distinguish confirmed information from predictions.</code></pre></div>
 
       <section id="iterations">
 
-        <span class="section-number">06 / ITERATIES</span>
+        <span class="section-number">07 / ITERATIES</span>
         <h2>Technische problemen en iteraties</h2>
 
         <p>
@@ -1537,7 +1518,7 @@ Adapt your predictions when corrected.</code></pre>
 
       <section id="testing">
 
-        <span class="section-number">07 / TESTEN</span>
+        <span class="section-number">08 / TESTEN</span>
         <h2>Technische testen en resultaten</h2>
 
         <p>
@@ -2305,7 +2286,7 @@ Teddy: The penguin blows a soft snooze-blow and turns the cookie into a glowing 
 
       <section id="surveillance">
 
-        <span class="section-number">08 / SURVEILLANCE</span>
+        <span class="section-number">09 / SURVEILLANCE</span>
         <h2>Surveillance en het ouderdashboard</h2>
 
         <p>
@@ -2579,7 +2560,7 @@ Teddy: The penguin blows a soft snooze-blow and turns the cookie into a glowing 
 
       <section id="gitlab">
 
-        <span class="section-number">09 / GITLAB</span>
+        <span class="section-number">10 / GITLAB</span>
         <h2>GitLab, versiebeheer en merge conflicts</h2>
 
         
@@ -2910,7 +2891,7 @@ git merge origin/Development</code></pre>
 
       <section id="fieldtesting">
 
-        <span class="section-number">10 / FIELD TESTING</span>
+        <span class="section-number">11 / FIELD TESTING</span>
         <h2>Gebruikerstesten</h2>
 
         <p>
@@ -3036,7 +3017,7 @@ git merge origin/Development</code></pre>
 
       <section id="reflection">
 
-        <span class="section-number">11 / REFLECTIE</span>
+        <span class="section-number">12 / REFLECTIE</span>
         <h2>Persoonlijke reflectie</h2>
 
         <p>
@@ -3341,7 +3322,7 @@ git merge origin/Development</code></pre>
 
       <section id="next">
 
-        <span class="section-number">12 / VOORUITBLIK</span>
+        <span class="section-number">13 / VOORUITBLIK</span>
         <h2>Vervolg voor Sprint 4</h2>
 
         <p>
